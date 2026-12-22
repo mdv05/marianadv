@@ -12,8 +12,8 @@ const translations = {
         },
         // Hero Section
         hero: {
-            subtitle: "Actuarial Science & Data Analytics",
-            description: "I'm an actuarial science student at UConn, graduating in May 2027. This past summer I interned at MassMutual on the Product Pricing & Assumption Oversight team, and now I'm looking for full-time roles in actuarial, analytics, and product work.",
+            subtitle: "Actuarial Science, Analytics & Insurance",
+            description: "I'm an actuarial science student at UConn, graduating in May 2027. This past summer I interned at MassMutual on the Product Pricing & Assumption Oversight team. I passed Exam FM in December 2026, and I'm looking for full-time roles in actuarial, analytics, product, and underwriting work.",
             stats: {
                 gpa: "GPA",
                 experience: "Internships",
@@ -51,11 +51,11 @@ const translations = {
                 },
                 actuarial: {
                     title: "Actuarial Science",
-                    desc: "Product pricing, pension valuation, and gain/loss analysis, with Exam FM in December 2026"
+                    desc: "Product pricing, pension valuation, and gain/loss analysis, with Exam FM passed in December 2026"
                 },
                 leadership: {
                     title: "Leadership",
-                    desc: "Leading a 16-member committee at UAS, plus roles with OLA and VSA"
+                    desc: "Leading a 23-member committee at UAS, plus roles with OLA and VSA"
                 }
             }
         },
@@ -68,9 +68,10 @@ const translations = {
                 title: "Bachelor of Arts",
                 subtitle: "Mathematics/Actuarial Science",
                 description: "University of Connecticut, Storrs",
-                gpa: "GPA: 3.53/4.0",
+                gpa: "GPA: 3.54/4.0",
                 badges: {
-                    exam: "Exam FM: December 2026",
+                    exam: "Exam FM: Passed December 2026",
+                    examP: "Exam P: Sitting March 2027",
                     veeEcon: "VEE Economics",
                     veeAcct: "VEE Accounting",
                     honors: "Honors Program"
@@ -106,13 +107,13 @@ const translations = {
             massmutual: {
                 role: "Actuarial Intern | Product Pricing & Assumption Oversight",
                 date: "May 2026 - August 2026 | Boston, MA",
-                desc: "I enhanced the Excel/VBA tool that breaks down why each product's planned profitability (Value of New Business) changed from one plan to the next, across 17 product lines. I met with the pricing teams that submit data to it and shaped the tool around how they work, which replaced months of manual adjustment with a repeatable workflow. While testing it, I found that one product's data wasn't flowing downstream because a lookup only returned its first match, so I rebuilt the lookups and new products now flow through automatically. I presented the changes to actuaries and senior leaders and rebuilt the quarterly VNB deck for executive leadership so it populates instantly. I also won the intern case competition with a five-person team by designing an NIL annuity for student-athletes.",
+                desc: "I enhanced the Excel/VBA tool that breaks down why each product's planned profitability (Value of New Business) changed from one plan to the next, across 17 product lines. I met with the pricing teams that submit data to it and shaped the tool around how they work, which replaced months of manual adjustment with a repeatable workflow built for a future Power BI migration. While testing it, I found that one product's data wasn't flowing downstream because a lookup only returned its first match, so I rebuilt the lookups and new products now flow through automatically. I presented the changes to actuaries and senior leaders and rebuilt the quarterly VNB deck for executive leadership so it populates instantly. I also won the company-wide, one-day intern case competition with a five-person team by designing an NIL (name, image, and likeness) annuity for student-athletes.",
                 skills: ["Excel", "VBA", "Data Validation", "Automation", "Product Pricing"]
             },
             segal: {
                 role: "Actuarial Intern | Retirement Consulting",
                 date: "May 2025 - August 2025 | Farmington, CT",
-                desc: "I ran pension valuation roll-forwards and gain/loss analysis for multiemployer clients, loading and validating plan data and explaining why actual results differed from what was expected. I also assisted credentialed actuaries on annual government filings. I led our intern group project too, setting the deadlines and the overall direction, and it won: a retirement-planning site pairing a dashboard (RetireHub) with a generative-AI chatbot (RetireChat).",
+                desc: "I ran pension valuation roll-forwards and gain/loss analysis for multiemployer clients, loading and validating plan data and explaining why actual results differed from what was expected. I also assisted credentialed actuaries on annual government filings. Outside the client work, I led our intern group project, setting the deadlines and the overall direction, and built and deployed the proofs of concept: a retirement-planning dashboard site with user logins (RetireHub) and a generative-AI chatbot (RetireChat). The project won.",
                 skills: ["Pension Valuation", "Gain/Loss Analysis", "Data Validation", "Team Leadership", "Excel"]
             },
             model: {
@@ -139,9 +140,9 @@ const translations = {
                 professional: "Professional Skills"
             },
             items: {
-                programming: ["Python", "R", "VBA", "React", "HTML/CSS", "Streamlit"],
+                programming: ["Python", "R", "VBA", "React", "Streamlit"],
                 ai: ["Claude Code", "Gemini API", "Copilot", "GitHub", "Google Cloud"],
-                actuarial: ["Microsoft Excel", "Data Validation", "Data Analysis", "Financial Modeling", "Product Pricing", "Pension Valuation", "Gain/Loss Analysis", "Monte Carlo Simulation", "Credibility Weighting", "Government Filings"],
+                actuarial: ["Microsoft Excel", "Data Validation", "Data Analysis", "Financial Modeling", "Product Pricing", "Insurance Product Design", "Pension Valuation", "Gain/Loss Analysis", "Monte Carlo Simulation", "Credibility Weighting", "Government Filings"],
                 professional: ["Project Management", "Team Leadership", "Public Speaking", "Event Planning", "PowerPoint", "Figma", "Spanish (Fluent)", "English (Native)"]
             }
         },
@@ -177,7 +178,7 @@ const translations = {
             },
             futurescope: {
                 title: "FutureScope: Retirement Planning Web App",
-                desc: "A retirement projection web app I built and deployed. It uses Monte Carlo simulation, compound growth, and inflation-adjusted present values to show a realistic range of outcomes instead of a single guess. The idea came from a question people outside the field kept asking me: \"can you help me with insurance?\"",
+                desc: "A retirement projection web app I built and deployed. It uses Monte Carlo simulation, compound growth, and inflation-adjusted present values to show a range of outcomes and the probability of reaching a savings goal. The idea came from a question people outside the field kept asking me: \"can you help me with insurance?\"",
                 link: "View Live Calculator →",
                 tech: ["React", "GitHub Pages", "Monte Carlo Simulation", "Present Value"]
             }
@@ -195,7 +196,7 @@ const translations = {
             uas: {
                 role: "VP of Member Development",
                 date: "September 2024 - Present | Storrs, CT",
-                desc: "Since September 2026, I've led a 16-member committee split into three teams: Engagement for socials, Peer Learning for workshops, and Resources for member materials. I also write our recruitment emails. Before that, I was Director of Fundraising, running fundraisers for speaker events and member programming, and Director of DEI, where I organized UAS's first DEI event with six affinity organizations.",
+                desc: "Since September 2026, I've led a 23-member committee split into three teams: Engagement for socials, Peer Learning for workshops, and Resources for member materials. One of our socials sold more than 130 tickets. I also write our recruitment emails. Before that, I was Director of Fundraising, running fundraisers for speaker events and member programming, and Director of DEI, where I organized UAS's first DEI event with six affinity organizations.",
                 skills: ["Team Leadership", "Marketing", "Fundraising", "DEI"]
             },
             vsa: {
@@ -222,7 +223,7 @@ const translations = {
         // Contact Section
         contact: {
             title: "Get in Touch",
-            description: "Email is the best way to reach me. I'm happy to talk about actuarial work, analytics, product roles, or any of the projects above.",
+            description: "Email is the best way to reach me. I'm happy to talk about actuarial, analytics, product, or underwriting roles, or any of the projects above.",
             labels: {
                 email: "Email",
                 phone: "Phone",
@@ -248,8 +249,8 @@ const translations = {
         },
         // Hero Section
         hero: {
-            subtitle: "Ciencias Actuariales y Análisis de Datos",
-            description: "Soy estudiante de ciencias actuariales en UConn y me gradúo en mayo de 2027. El verano pasado hice mi internado en MassMutual en el equipo de Product Pricing & Assumption Oversight, y ahora estoy buscando trabajo a tiempo completo en el área actuarial, de análisis de datos y de productos.",
+            subtitle: "Ciencias Actuariales, Análisis y Seguros",
+            description: "Soy estudiante de ciencias actuariales en UConn y me gradúo en mayo de 2027. El verano pasado hice mi internado en MassMutual en el equipo de Product Pricing & Assumption Oversight. Aprobé el Examen FM en diciembre de 2026 y estoy buscando trabajo a tiempo completo en el área actuarial, de análisis de datos, de productos y de suscripción de seguros.",
             stats: {
                 gpa: "Promedio",
                 experience: "Internados",
@@ -287,11 +288,11 @@ const translations = {
                 },
                 actuarial: {
                     title: "Ciencias Actuariales",
-                    desc: "Pricing de productos, valuación de pensiones y análisis de ganancias y pérdidas, con el Examen FM en diciembre de 2026"
+                    desc: "Pricing de productos, valuación de pensiones y análisis de ganancias y pérdidas, con el Examen FM aprobado en diciembre de 2026"
                 },
                 leadership: {
                     title: "Liderazgo",
-                    desc: "Lidero un comité de 16 miembros en UAS, además de roles con OLA y VSA"
+                    desc: "Lidero un comité de 23 miembros en UAS, además de roles con OLA y VSA"
                 }
             }
         },
@@ -304,9 +305,10 @@ const translations = {
                 title: "Bachillerato en Artes",
                 subtitle: "Matemáticas/Ciencias Actuariales",
                 description: "Universidad de Connecticut, Storrs",
-                gpa: "GPA: 3.53/4.0",
+                gpa: "GPA: 3.54/4.0",
                 badges: {
-                    exam: "Examen FM: Diciembre 2026",
+                    exam: "Examen FM: Aprobado, diciembre 2026",
+                    examP: "Examen P: Marzo 2027",
                     veeEcon: "VEE Economía",
                     veeAcct: "VEE Contabilidad",
                     honors: "Programa de Honores"
@@ -342,13 +344,13 @@ const translations = {
             massmutual: {
                 role: "Internado Actuarial | Pricing de Productos y Supervisión de Supuestos",
                 date: "Mayo 2026 - Agosto 2026 | Boston, MA",
-                desc: "Mejoré la herramienta de Excel/VBA que desglosa por qué cambió la rentabilidad planificada de cada producto (Valor de Nuevos Negocios) de un plan al siguiente, en 17 líneas de productos. Me reuní con los equipos de pricing que le envían datos y diseñé la herramienta según su forma de trabajar, lo que reemplazó meses de ajustes manuales con un proceso repetible. Mientras la probaba, encontré que los datos de un producto no llegaban a los reportes porque una búsqueda solo devolvía la primera coincidencia, así que reconstruí las búsquedas y ahora los productos nuevos fluyen automáticamente. Presenté los cambios a actuarios y líderes sénior y reconstruí el deck trimestral de VNB para el liderazgo ejecutivo para que se llene al instante. También gané la competencia de casos de los internos con un equipo de cinco personas diseñando una anualidad NIL para atletas estudiantiles.",
+                desc: "Mejoré la herramienta de Excel/VBA que desglosa por qué cambió la rentabilidad planificada de cada producto (Valor de Nuevos Negocios) de un plan al siguiente, en 17 líneas de productos. Me reuní con los equipos de pricing que le envían datos y diseñé la herramienta según su forma de trabajar, lo que reemplazó meses de ajustes manuales con un proceso repetible, preparado para una futura migración a Power BI. Mientras la probaba, encontré que los datos de un producto no llegaban a los reportes porque una búsqueda solo devolvía la primera coincidencia, así que reconstruí las búsquedas y ahora los productos nuevos fluyen automáticamente. Presenté los cambios a actuarios y líderes sénior y reconstruí el deck trimestral de VNB para el liderazgo ejecutivo para que se llene al instante. También gané la competencia de casos de un día para todos los internos de la compañía con un equipo de cinco personas, diseñando una anualidad NIL (nombre, imagen y semejanza) para atletas estudiantiles.",
                 skills: ["Excel", "VBA", "Validación de Datos", "Automatización", "Pricing de Productos"]
             },
             segal: {
                 role: "Internado Actuarial | Consultoría de Retiro",
                 date: "Mayo 2025 - Agosto 2025 | Farmington, CT",
-                desc: "Hice roll-forwards de valuaciones de pensiones y análisis de ganancias y pérdidas para clientes multiempleador, cargando y validando los datos de los planes y explicando por qué los resultados reales fueron diferentes a lo esperado. También apoyé a actuarios acreditados en las radicaciones gubernamentales anuales. Además, dirigí el proyecto de grupo de los internos, poniendo las fechas límite y la dirección general, y ganó: un sitio de planificación de retiro que combinaba un dashboard (RetireHub) con un chatbot de IA generativa (RetireChat).",
+                desc: "Hice roll-forwards de valuaciones de pensiones y análisis de ganancias y pérdidas para clientes multiempleador, cargando y validando los datos de los planes y explicando por qué los resultados reales fueron diferentes a lo esperado. También apoyé a actuarios acreditados en las radicaciones gubernamentales anuales. Además, dirigí el proyecto de grupo de los internos, poniendo las fechas límite y la dirección general, y construí y lancé las pruebas de concepto: un sitio de planificación de retiro con dashboard y acceso de usuarios (RetireHub) y un chatbot de IA generativa (RetireChat). El proyecto ganó.",
                 skills: ["Valuación de Pensiones", "Ganancias y Pérdidas", "Validación de Datos", "Liderazgo de Equipo", "Excel"]
             },
             model: {
@@ -375,9 +377,9 @@ const translations = {
                 professional: "Destrezas Profesionales"
             },
             items: {
-                programming: ["Python", "R", "VBA", "React", "HTML/CSS", "Streamlit"],
+                programming: ["Python", "R", "VBA", "React", "Streamlit"],
                 ai: ["Claude Code", "Gemini API", "Copilot", "GitHub", "Google Cloud"],
-                actuarial: ["Microsoft Excel", "Validación de Datos", "Análisis de Datos", "Modelado Financiero", "Pricing de Productos", "Valuación de Pensiones", "Ganancias y Pérdidas", "Simulación Monte Carlo", "Ponderación de Credibilidad", "Radicaciones Gubernamentales"],
+                actuarial: ["Microsoft Excel", "Validación de Datos", "Análisis de Datos", "Modelado Financiero", "Pricing de Productos", "Diseño de Productos de Seguros", "Valuación de Pensiones", "Ganancias y Pérdidas", "Simulación Monte Carlo", "Ponderación de Credibilidad", "Radicaciones Gubernamentales"],
                 professional: ["Manejo de Proyectos", "Liderazgo de Equipo", "Hablar en Público", "Planificación de Eventos", "PowerPoint", "Figma", "Español (fluido)", "Inglés (nativo)"]
             }
         },
@@ -413,7 +415,7 @@ const translations = {
             },
             futurescope: {
                 title: "FutureScope: App Web de Planificación de Retiro",
-                desc: "Una app web de proyección de retiro que construí y lancé. Usa simulación Monte Carlo, crecimiento compuesto y valor presente ajustado por inflación para mostrar un rango realista de resultados en vez de un solo número. La idea salió de una pregunta que la gente fuera del campo me hacía mucho: \"¿me puedes ayudar con mi seguro?\"",
+                desc: "Una app web de proyección de retiro que construí y lancé. Usa simulación Monte Carlo, crecimiento compuesto y valor presente ajustado por inflación para mostrar un rango de resultados y la probabilidad de alcanzar una meta de ahorro. La idea salió de una pregunta que la gente fuera del campo me hacía mucho: \"¿me puedes ayudar con mi seguro?\"",
                 link: "Ver Calculadora →",
                 tech: ["React", "GitHub Pages", "Simulación Monte Carlo", "Valor Presente"]
             }
@@ -431,7 +433,7 @@ const translations = {
             uas: {
                 role: "VP de Desarrollo de Miembros",
                 date: "Septiembre 2024 - Presente | Storrs, CT",
-                desc: "Desde septiembre de 2026 dirijo un comité de 16 miembros dividido en tres equipos: Engagement para actividades sociales, Peer Learning para talleres y Resources para materiales de los miembros. También escribo nuestros emails de reclutamiento. Antes fui Directora de Recaudación de Fondos, organizando eventos que apoyaron charlas y programación para los miembros, y Directora de DEI, donde organicé el primer evento de DEI de UAS con seis organizaciones de afinidad.",
+                desc: "Desde septiembre de 2026 dirijo un comité de 23 miembros dividido en tres equipos: Engagement para actividades sociales, Peer Learning para talleres y Resources para materiales de los miembros. Una de nuestras actividades sociales vendió más de 130 boletos. También escribo nuestros emails de reclutamiento. Antes fui Directora de Recaudación de Fondos, organizando eventos que apoyaron charlas y programación para los miembros, y Directora de DEI, donde organicé el primer evento de DEI de UAS con seis organizaciones de afinidad.",
                 skills: ["Liderazgo de Equipo", "Marketing", "Recaudación de Fondos", "DEI"]
             },
             vsa: {
@@ -458,7 +460,7 @@ const translations = {
         // Contact Section
         contact: {
             title: "Escríbeme",
-            description: "La mejor forma de contactarme es por email. Me encanta hablar de trabajo actuarial, análisis de datos, roles de producto o cualquiera de los proyectos de arriba.",
+            description: "La mejor forma de contactarme es por email. Me encanta hablar de roles actuariales, de análisis de datos, de producto o de suscripción de seguros, o de cualquiera de los proyectos de arriba.",
             labels: {
                 email: "Email",
                 phone: "Teléfono",
