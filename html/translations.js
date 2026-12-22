@@ -13,7 +13,7 @@ const translations = {
         // Hero Section
         hero: {
             subtitle: "Actuarial Science, Analytics & Insurance",
-            description: "I'm an actuarial science student at UConn, graduating in May 2027. This past summer I interned at MassMutual on the Product Pricing & Assumption Oversight team. I passed Exam FM in December 2026, and I'm looking for full-time roles in actuarial, analytics, product, and underwriting work.",
+            description: "I'm an actuarial science student at UConn, graduating in May 2027. This past summer I interned at MassMutual on the Product Pricing & Assumption Oversight team, and I'm looking for full-time roles in actuarial, analytics, product, and underwriting work.",
             stats: {
                 gpa: "GPA",
                 experience: "Internships",
@@ -250,7 +250,7 @@ const translations = {
         // Hero Section
         hero: {
             subtitle: "Ciencias Actuariales, Análisis y Seguros",
-            description: "Soy estudiante de ciencias actuariales en UConn y me gradúo en mayo de 2027. El verano pasado hice mi internado en MassMutual en el equipo de Product Pricing & Assumption Oversight. Aprobé el Examen FM en diciembre de 2026 y estoy buscando trabajo a tiempo completo en el área actuarial, de análisis de datos, de productos y de suscripción de seguros.",
+            description: "Soy estudiante de ciencias actuariales en UConn y me gradúo en mayo de 2027. El verano pasado hice mi internado en MassMutual en el equipo de Product Pricing & Assumption Oversight, y estoy buscando trabajo a tiempo completo en el área actuarial, de análisis de datos, de productos y de suscripción de seguros.",
             stats: {
                 gpa: "Promedio",
                 experience: "Internados",
